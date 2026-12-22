@@ -22,7 +22,7 @@
 | 🎓 **Course** | B.Tech - Computer Science (CSE Core) - 1st Year |
 | 🏛️ **University** | Rungta International Skills University, Bhilai |
 | 🆔 **ERP ID** | RU-26-00150 |
-| 📍 **City** | Bhilai, Chhattisgarh |
+| 📍 **City** | Sakti, Chhattisgarh |
 | 📧 **Email** | [mahendrakumardewangan9034@gmail.com](mailto:mahendrakumardewangan9034@gmail.com) |
 | 🐙 **GitHub** | [mahendrakumardewangan-lgtm](https://github.com/mahendrakumardewangan-lgtm) |
 
