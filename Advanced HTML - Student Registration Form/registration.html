@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+</head>
+<body bgcolor="#EEF2FF" text="#1F2937">
+<font face="Verdana">
+
+  <!-- Header -->
+  <table align="center" width="95%" bgcolor="#312E81" cellpadding="16" cellspacing="0">
+    <tr>
+      <td align="center">
+        <font color="#FFFFFF">
+          <h1>🎓 Student Registration</h1>
+          <p>Admissions Open • Session 2027</p>
+        </font>
+      </td>
+    </tr>
+  </table>
+  <br>
+
+  <!-- Form -->
+  <form>
+    <table align="center" width="95%" bgcolor="#FFFFFF" cellpadding="10" cellspacing="0">
+      <tr bgcolor="#C7D2FE">
+        <th colspan="2" align="left">📝 Personal Details</th>
+      </tr>
+      <tr>
+        <td width="35%"><label for="name"><b>Full Name</b></label></td>
+        <td><input type="text" id="name" name="name" placeholder="Your full name" required></td>
+      </tr>
+      <tr bgcolor="#F5F7FF">
+        <td><label for="email"><b>Email</b></label></td>
+        <td><input type="email" id="email" name="email" placeholder="name@example.com" required></td>
+      </tr>
+      <tr>
+        <td><label for="phone"><b>Phone</b></label></td>
+        <td><input type="tel" id="phone" name="phone" placeholder="10-digit number" pattern="[0-9]{10}" maxlength="10" title="Enter exactly 10 digits" required></td>
+      </tr>
+      <tr bgcolor="#F5F7FF">
+        <td><label for="dob"><b>Date of Birth</b></label></td>
+        <td><input type="date" id="dob" name="dob" required></td>
+      </tr>
+      <tr>
+        <td><b>Gender</b></td>
+        <td>
+          <label><input type="radio" name="gender" value="Male" required> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+        </td>
+      </tr>
+      <tr bgcolor="#C7D2FE">
+        <th colspan="2" align="left">📚 Course Selection</th>
+      </tr>
+      <tr>
+        <td><label for="course"><b>Course</b></label></td>
+        <td>
+          <select id="course" name="course" required>
+            <option value="">-- Select --</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>BCom</option>
+            <option>BBA</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="✅ Submit">
+          <input type="reset" value="🔄 Reset">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+  <!-- Student table -->
+  <h2 align="center">👨‍🎓 Registered Students</h2>
+  <table align="center" width="95%" bgcolor="#312E81" cellpadding="10" cellspacing="1">
+    <tr>
+      <th><font color="#FFFFFF">Name</font></th>
+      <th><font color="#FFFFFF">Roll No.</font></th>
+      <th><font color="#FFFFFF">Course</font></th>
+    </tr>
+    <tr align="center" bgcolor="#FFFFFF">
+      <td>Mahendra Kumar</td>
+      <td>101</td>
+      <td>B.Tech</td>
+    </tr>
+    <tr align="center" bgcolor="#E0E7FF">
+      <td>Priya Verma</td>
+      <td>102</td>
+      <td>BCA</td>
+    </tr>
+    <tr align="center" bgcolor="#FFFFFF">
+      <td>Rohan Gupta</td>
+      <td>103</td>
+      <td>BCom</td>
+    </tr>
+  </table>
+
+  <p align="center"><small>© 2027 Student Portal</small></p>
+
+</font>
+</body>
+</html>
