@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Web%20Development%20Projects&fontSize=42&fontAlignY=35" width="100%" alt="Web Development Projects" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Web%20Development%20Practicals&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Mahendra%20Kumar&descAlignY=58&descSize=20" width="100%" alt="Web Development Practicals by Mahendra Kumar"/>
 
-### ✨ From my first HTML tag to a complete portfolio ✨
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=36BCF7&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B+I'm+Mahendra+Kumar;HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript;5+Practicals%2C+1+Repository+%F0%9F%9A%80" alt="Typing introduction"/>
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
@@ -14,82 +14,76 @@
 
 ---
 
-## 🚀 About This Repository
+## 👤 About Me
 
-Five hands-on projects built with **VS Code**, showing my step-by-step journey through front-end web development: structure, style and interactivity.
-
-## 📂 Projects at a Glance
-
-| # | Project | What it does | Tech |
-|:-:|---------|--------------|------|
-| 1 | 👋 **My Introduction Page** | A page about me | HTML |
-| 2 | 📝 **Student Registration Form** | Form and student table | HTML |
-| 3 | 🎓 **My College Webpage** | Styled college page | HTML, CSS |
-| 4 | 🧮 **Simple Calculator** | Four basic operations | HTML, CSS, JS |
-| 5 | 🌟 **Personal Portfolio** | Final project | HTML, CSS, JS |
+| | |
+|---|---|
+| 🧑 **Name** | Mahendra Kumar |
+| 🎓 **Course** | B.Tech - Computer Science (CSE Core) - 1st Year |
+| 🏛️ **University** | Rungta International Skills University, Bhilai |
+| 🆔 **ERP ID** | RU-26-00150 |
+| 📍 **City** | Bhilai, Chhattisgarh |
+| 📧 **Email** | [mahendrakumardewangan9034@gmail.com](mailto:mahendrakumardewangan9034@gmail.com) |
+| 🐙 **GitHub** | [mahendrakumardewangan-lgtm](https://github.com/mahendrakumardewangan-lgtm) |
 
 ---
 
-## 🔍 Project Details
+## 🚀 Practicals
 
-### 👋 1. My Introduction Page
-- Name heading, short introduction and photo
-- Education and hobbies in lists
-- Link to my GitHub or LinkedIn profile
+| # | Practical | Highlights | Open |
+|:-:|---|---|:-:|
+| 1 | 🙋 **Introduction Page** | Photo, lists, profile link | [View ➜](./practical-1-introduction/) |
+| 2 | 📝 **Registration Form** | Inputs, radio, dropdown, table | [View ➜](./practical-2-registration-form/) |
+| 3 | 🏫 **College Webpage** | Navbar, course boxes, hover effect | [View ➜](./practical-3-college-webpage/) |
+| 4 | 🧮 **Calculator** | ➕ ➖ ✖️ ➗ with JavaScript | [View ➜](./practical-4-calculator/) |
+| 5 | 💼 **Portfolio Website** | Six sections and a JS feature | [View ➜](./portfolio/) |
 
-### 📝 2. Student Registration Form
-- Name, email, phone number and date of birth fields
-- Gender radio buttons, course dropdown and submit button
-- Table of 3 students with roll numbers and courses
+---
 
-### 🎓 3. My College Webpage
-- Heading, navigation menu and welcome message
-- 3 courses in separate boxes
-- Background colours, borders, spacing, custom fonts and hover effects
+## 🗺️ Learning Journey
 
-### 🧮 4. Simple Calculator
-- Two number inputs
-- ➕ ➖ ✖️ ➗ operation buttons
-- Result displayed on the page using JavaScript
-
-### 🌟 5. Personal Portfolio Website
-- Sections: Home, About Me, Education, Skills, Projects and Contact
-- Photo, introduction and education details
-- CSS styling and an interactive JavaScript feature
+```mermaid
+flowchart LR
+    A[HTML Basics] --> B[Forms and Tables] --> C[CSS Styling] --> D[JavaScript] --> E[Portfolio]
+```
 
 ---
 
 ## 🗂️ Folder Structure
 
+<details>
+<summary><b>Click to expand 📁</b></summary>
+
 ```text
-📦 web-development-projects
- ┣ 📁 introduction-page     → index.html
- ┣ 📁 registration-form     → registration.html
- ┣ 📁 college-webpage       → index.html, style.css
- ┣ 📁 calculator            → index.html, style.css, script.js
- ┣ 📁 portfolio             → portfolio website files
- ┗ 📄 README.md
+web-development-practicals/
+├── practical-1-introduction/        index.html, photo.jpg
+├── practical-2-registration-form/   registration.html
+├── practical-3-college-webpage/     index.html, style.css
+├── practical-4-calculator/          index.html, style.css, script.js
+├── portfolio/                       index.html, style.css, script.js, photo.jpg
+└── README.md
 ```
 
-## 🎯 What I Learned
+</details>
 
-- ✅ Building pages with semantic HTML, forms, lists and tables
-- ✅ Styling with colours, fonts, spacing and hover effects
-- ✅ Adding interactivity with JavaScript
-- ✅ Uploading and managing code on GitHub
+---
+
+## ▶️ How to Run
+
+```bash
+git clone https://github.com/mahendrakumardewangan-lgtm/web-development-practicals.git
+```
+
+Open the folder in **VS Code**, then open any `.html` file in your browser (or use **Live Server**).
 
 ---
 
 <div align="center">
 
-## 🤝 Connect With Me
+### ⭐ Thanks for visiting! ⭐
 
-[![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/YOUR-USERNAME)
+**Made with ❤️ by Mahendra Kumar**
 
-**Made with ❤️ by Mehul**
-
-⭐ *If you like these projects, give this repository a star!* ⭐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt=""/>
 
 </div>
