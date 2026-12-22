@@ -1,0 +1,145 @@
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  background: #f4f6fb;
+  color: #1e293b;
+  text-align: center;
+}
+
+h1, h2, h3 { font-family: Georgia, serif; }
+
+nav {
+  position: sticky;
+  top: 0;
+  background: #0b1437;
+  padding: 12px;
+}
+
+nav a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #fbbf24;
+  color: #0b1437;
+  transform: translateY(-3px);
+}
+
+header {
+  background: linear-gradient(135deg, #1e1b4b, #4338ca, #0ea5e9);
+  color: white;
+  padding: 55px 20px;
+}
+
+header h1 { font-size: 2.2rem; margin: 10px 0; }
+
+.logo { font-size: 3.5rem; }
+
+.welcome {
+  background: white;
+  max-width: 650px;
+  margin: -30px auto 20px;
+  width: 85%;
+  padding: 25px;
+  border-top: 5px solid #fbbf24;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(30, 27, 75, 0.18);
+}
+
+.button {
+  display: inline-block;
+  background: #4338ca;
+  color: white;
+  text-decoration: none;
+  padding: 10px 24px;
+  border-radius: 25px;
+}
+
+.button:hover { background: #1e1b4b; }
+
+.courses {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 21px;
+  padding: 0 20px 35px;
+}
+
+.box {
+  background: white;
+  width: 230px;
+  padding: 22px;
+  border: 2px solid #c7d2fe;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.box:hover {
+  border-color: #4338ca;
+  transform: translateY(-8px);
+  box-shadow: 0 12px 22px rgba(67, 56, 202, 0.25);
+}
+
+.box span { font-size: 2.5rem; }
+
+footer {
+  background: #0b1437;
+  color: white;
+  padding: 15px;
+}
+
+/* Extra style */
+body { background: linear-gradient(180deg, #eef2ff, #fdf4ff); }
+
+nav { z-index: 10; box-shadow: 0 4px 14px rgba(11, 20, 55, 0.35); }
+
+header {
+  background: linear-gradient(-45deg, #1e1b4b, #6d28d9, #db2777, #0ea5e9);
+  background-size: 300% 300%;
+  animation: flow 10s ease infinite;
+  padding: 70px 20px 80px;
+  border-radius: 0 0 50% 50% / 0 0 40px 40px;
+}
+
+header h1 { text-shadow: 0 4px 12px rgba(0, 0, 0, 0.35); }
+
+.logo { animation: float 3s ease-in-out infinite; }
+
+h2 { color: #4c1d95; }
+
+#courses > h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 5px;
+  margin: 10px auto 25px;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #6d28d9, #db2777);
+}
+
+.button { background: linear-gradient(90deg, #6d28d9, #db2777); transition: 0.3s; }
+.button:hover { transform: scale(1.08); }
+
+.box { border: 0; border-top: 6px solid #6d28d9; box-shadow: 0 6px 18px rgba(76, 29, 149, 0.12); }
+.box:nth-child(2) { border-top-color: #db2777; }
+.box:nth-child(3) { border-top-color: #0ea5e9; }
+
+@keyframes flow {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  header, .logo { animation: none; }
+}
