@@ -86,7 +86,7 @@ Five hands-on projects built with **VS Code**, showing my step-by-step journey t
 
 [![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/YOUR-USERNAME)
 
-**Made with ❤️ by Mahendra kumar**
+**Made with ❤️ by Mehul**
 
 ⭐ *If you like these projects, give this repository a star!* ⭐
 
