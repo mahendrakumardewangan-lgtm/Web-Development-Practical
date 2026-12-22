@@ -28,15 +28,89 @@
 
 ---
 
-## 🚀 Practicals
+## 🚀 My Practicals
 
-| # | Practical | Highlights | Open |
-|:-:|---|---|:-:|
-| 1 | 🙋 **Introduction Page** | Photo, lists, profile link | [View ➜](https://github.com/mahendrakumardewangan-lgtm/web-development-practicals/blob/main/practical-1-introduction/README.md) |
-| 2 | 📝 **Registration Form** | Inputs, radio, dropdown, table | [View ➜](https://github.com/mahendrakumardewangan-lgtm/web-development-practicals/blob/main/practical-2-registration-form/README.md) |
-| 3 | 🏫 **College Webpage** | Navbar, course boxes, hover effect | [View ➜](https://github.com/mahendrakumardewangan-lgtm/web-development-practicals/blob/main/practical-3-college-webpage/README.md) |
-| 4 | 🧮 **Calculator** | ➕ ➖ ✖️ ➗ with JavaScript | [View ➜](https://github.com/mahendrakumardewangan-lgtm/web-development-practicals/blob/main/practical-4-calculator/README.md) |
-| 5 | 💼 **Portfolio Website** | Six sections and a JS feature | [View ➜](https://github.com/mahendrakumardewangan-lgtm/web-development-practicals/blob/main/portfolio/README.md) |
+### 👋 1. My Introduction Page
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square)
+
+> A simple webpage that introduces me.
+
+| Feature | Details |
+|---|---|
+| 🏷️ Heading | My name with a short introduction |
+| 🖼️ Photo | My picture on the page |
+| 📚 Lists | Education and hobbies |
+| 🔗 Profile | Link to my GitHub or LinkedIn |
+
+📄 **Files:** `index.html`
+
+---
+
+### 📝 2. Student Registration Form
+
+![HTML](https://img.shields.io/badge/HTML-8E44AD?style=flat-square) ![Forms](https://img.shields.io/badge/Forms-8E44AD?style=flat-square) ![Tables](https://img.shields.io/badge/Tables-8E44AD?style=flat-square)
+
+> A form to collect student details.
+
+| Feature | Details |
+|---|---|
+| ✍️ Inputs | Name, email, phone number, date of birth |
+| 🔘 Gender | Radio buttons |
+| 📋 Course | Dropdown menu with a submit button |
+| 📊 Table | 3 students with roll numbers and courses |
+
+📄 **Files:** `registration.html`
+
+---
+
+### 🎓 3. My College Webpage
+
+![HTML](https://img.shields.io/badge/HTML-1572B6?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square)
+
+> A styled webpage for my college.
+
+| Feature | Details |
+|---|---|
+| 🧭 Navigation | Menu with hover effect |
+| 🙌 Welcome | Heading and welcome message |
+| 📦 Courses | 3 courses in separate boxes |
+| 🎨 Design | Background colours, borders, spacing, fonts |
+
+📄 **Files:** `index.html`, `style.css`
+
+---
+
+### 🧮 4. Simple Calculator
+
+![HTML](https://img.shields.io/badge/HTML-F39C12?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F39C12?style=flat-square)
+
+> A calculator for two numbers.
+
+| Feature | Details |
+|---|---|
+| 🔢 Input | Two number boxes |
+| ➗ Operations | Add, subtract, multiply, divide |
+| 💡 Result | Shown on the page using JavaScript |
+
+📄 **Files:** `index.html`, `script.js`, `style.css` (optional)
+
+---
+
+### 🌟 5. Personal Portfolio Website
+
+![HTML](https://img.shields.io/badge/HTML-16A085?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-16A085?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-16A085?style=flat-square)
+
+> My final project: a website about me.
+
+| Feature | Details |
+|---|---|
+| 🗂️ Sections | Home, About Me, Education, Skills, Projects, Contact |
+| 🙋 Profile | Photo, introduction and education |
+| 🎨 Style | Attractive design with CSS |
+| ⚡ Interaction | At least one JavaScript feature |
+
+📄 **Files:** saved in the `portfolio` folder
 
 ---
 
@@ -51,9 +125,6 @@ flowchart LR
 
 ## 🗂️ Folder Structure
 
-<details>
-<summary><b>Click to expand 📁</b></summary>
-
 ```text
 web-development-practicals/
 ├── practical-1-introduction/        index.html, photo.jpg
@@ -63,8 +134,6 @@ web-development-practicals/
 ├── portfolio/                       index.html, style.css, script.js, photo.jpg
 └── README.md
 ```
-
-</details>
 
 ---
 
