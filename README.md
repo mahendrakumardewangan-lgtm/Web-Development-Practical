@@ -32,11 +32,11 @@
 
 | # | Practical | Highlights | Open |
 |:-:|---|---|:-:|
-| 1 | 🙋 **Introduction Page** | Photo, lists, profile link | [View ➜](./practical-1-introduction/) |
-| 2 | 📝 **Registration Form** | Inputs, radio, dropdown, table | [View ➜](./practical-2-registration-form/) |
-| 3 | 🏫 **College Webpage** | Navbar, course boxes, hover effect | [View ➜](./practical-3-college-webpage/) |
-| 4 | 🧮 **Calculator** | ➕ ➖ ✖️ ➗ with JavaScript | [View ➜](./practical-4-calculator/) |
-| 5 | 💼 **Portfolio Website** | Six sections and a JS feature | [View ➜](./portfolio/) |
+| 1 | 🙋 **Introduction Page** | Photo, lists, profile link | [View ➜](https://github.com/mahendrakumardewangan-lgtm/web-development-practicals/blob/main/practical-1-introduction/README.md) |
+| 2 | 📝 **Registration Form** | Inputs, radio, dropdown, table | [View ➜](https://github.com/mahendrakumardewangan-lgtm/web-development-practicals/blob/main/practical-2-registration-form/README.md) |
+| 3 | 🏫 **College Webpage** | Navbar, course boxes, hover effect | [View ➜](https://github.com/mahendrakumardewangan-lgtm/web-development-practicals/blob/main/practical-3-college-webpage/README.md) |
+| 4 | 🧮 **Calculator** | ➕ ➖ ✖️ ➗ with JavaScript | [View ➜](https://github.com/mahendrakumardewangan-lgtm/web-development-practicals/blob/main/practical-4-calculator/README.md) |
+| 5 | 💼 **Portfolio Website** | Six sections and a JS feature | [View ➜](https://github.com/mahendrakumardewangan-lgtm/web-development-practicals/blob/main/portfolio/README.md) |
 
 ---
 
